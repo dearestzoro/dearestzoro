@@ -2,5 +2,5 @@
   <img src="https://github.com/dearestzoro/dearestzoro/blob/main/zoro.gif?raw=true" width="500">
 </p> 
 <p align="center">
-  my favourite vegetable
+  i’ve loved him since childhood. don’t ask me when, i forgor...（´∇｀''）
 </p>
