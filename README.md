@@ -5,5 +5,5 @@
   <a href="https://nuhas.atabook.org/">ata</a>
 </p>
 <p align="center">
-  i’ve loved him since childhood. don’t ask me when, i forgor...（´∇｀''） and yes i love both satoru and zoro
+  i’ve loved him since childhood. don’t ask me when, i forgor...（´∇｀''） and yes i love both satoru and zoro. i also love shanks ^_^
 </p>
